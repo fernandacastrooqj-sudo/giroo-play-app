@@ -243,7 +243,6 @@
     <a href="#inicio">Início</a>
     <a href="#continuar">Continuar</a>
     <a href="#catalogo">Catálogo</a>
-    <a href="#publicar">Publicar grátis</a>
   </nav>
   <label class="search">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -272,44 +271,9 @@
   </section>
   <div id="fileiras"></div>
 
-  <section class="publish" id="publicar">
-    <h2>Publicar grátis (GitHub Pages ou Vercel)</h2>
-    <p>Este site inteiro é <b>um único arquivo</b> (<code>index.html</code>) em HTML, CSS e JavaScript puro — sem banco de dados e sem custo. Baixe o arquivo, edite o catálogo no começo do código (está tudo comentado) colando os links do seu servidor, e publique em um dos dois lugares:</p>
-    <p><b>⚠️ Atenção, é sua plataforma pessoal:</b> site publicado no GitHub Pages ou na Vercel fica acessível para <b>qualquer pessoa que tiver o link</b>, e os links dos vídeos ficam visíveis no código da página. Não compartilhe o endereço. Se quiser privacidade total, não publique: guarde o <code>index.html</code> só no seu celular/PC e abra o arquivo direto — funciona igual, inclusive o Continuar Assistindo.</p>
-    <div class="publish-grid">
-      <div>
-        <h3><i></i>GitHub Pages</h3>
-        <ol>
-          <li>Crie uma conta grátis em <b>github.com</b> e clique em <b>New repository</b> (nome ex.: <code>giroo-play</code>). No plano grátis o Pages exige repositório público — por isso o aviso acima.</li>
-          <li>Clique em <b>uploading an existing file</b> e envie o <code>index.html</code>. Confirme em <b>Commit changes</b>.</li>
-          <li>No repositório, abra <b>Settings → Pages</b>.</li>
-          <li>Em <b>Branch</b>, escolha <code>main</code> e <code>/ (root)</code>, depois <b>Save</b>.</li>
-          <li>Em 1–2 minutos seu site fica no ar em <code>seuusuario.github.io/giroo-play</code>.</li>
-        </ol>
-      </div>
-      <div>
-        <h3 class="v"><i></i>Vercel</h3>
-        <ol>
-          <li>Crie uma conta grátis em <b>vercel.com</b> (pode entrar com o GitHub).</li>
-          <li>Clique em <b>Add New → Project</b> e importe o repositório do passo anterior — ou arraste a pasta com o <code>index.html</code>.</li>
-          <li>Não mude nada nas configurações (é HTML puro, sem build).</li>
-          <li>Clique em <b>Deploy</b> e espere alguns segundos.</li>
-          <li>Seu site ganha um link <code>giroo-play.vercel.app</code>, e cada alteração no GitHub atualiza sozinha.</li>
-        </ol>
-      </div>
-    </div>
-    <div class="dl">
-      <button class="btn btn-play" id="baixar-html">⬇ Baixar este site (index.html)</button>
-      <small>Depois é só abrir o arquivo, colar seus links no catálogo e enviar. A capa do Tokyo Revengers fica na pasta <code>assets/</code> — leve a pasta junto ou troque o campo <code>capa</code> pelo link do seu servidor.</small>
-    </div>
-  </section>
 </main>
 
-<footer>
-  <b>Giroo Play</b> — sua plataforma pessoal de desenhos. Os títulos são só o catálogo de exemplo:
-  troque nomes, sinopses e links pelos seus editando o <b>CATALOGO</b> no início do código.
-  O progresso de cada episódio fica salvo neste aparelho (localStorage) e retoma de onde você parou.
-</footer>
+<footer><b>Giroo Play</b> — seu universo de anime.</footer>
 
 <!-- modal da série -->
 <div class="overlay" id="serie-overlay" role="dialog" aria-modal="true">
